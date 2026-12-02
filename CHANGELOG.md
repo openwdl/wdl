@@ -22,7 +22,7 @@ version 1.4.0
 
 + Added `retry_on_validation_failure` to `task` and `task.previous` ([#808](https://github.com/openwdl/wdl/pull/808)).
 
-+ Introduced the `preemptible` task hint ([#728](https://github.com/openwdl/wdl/pull/728)).
++ Introduced the `preemptible` task hint ([#728](https://github.com/openwdl/wdl/pull/728), [#811](https://github.com/openwdl/wdl/pull/811)).
 
 + Added input and output `validation` blocks to tasks and workflows, reserving `validation` as a keyword. Input validation gates execution after its input dependencies resolve, while output validation checks completed outputs before they are exposed. Added the `retry_on_validation_failure` requirement to control whether output validation failures are retried.
   ([#778](https://github.com/openwdl/wdl/pull/778))
