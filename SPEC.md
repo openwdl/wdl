@@ -5178,7 +5178,7 @@ task make_label {
   }
 }
 
-workflow validation {
+workflow label_validation {
   input {
     String name
     Int age
@@ -5206,8 +5206,8 @@ Example input:
 
 ```json
 {
-  "validation.name": "Ada",
-  "validation.age": 36
+  "label_validation.name": "Ada",
+  "label_validation.age": 36
 }
 ```
 
@@ -5215,7 +5215,7 @@ Example output:
 
 ```json
 {
-  "validation.label": "Ada:36"
+  "label_validation.label": "Ada:36"
 }
 ```
 </p>
