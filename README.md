@@ -37,7 +37,7 @@ The WDL specification contains all relevant information for users and developers
 This GitHub project uses the branch for the current version of the specification as its primary branch, so you will always see the current version of the specification so long as you visit this project's [root URL][github-main].
 Users are strongly encouraged to use the current version of the specification unless absolutely necessary.
 
-* This branch is for version `1.3` of the specification ([link](https://github.com/openwdl/wdl/blob/wdl-1.3/SPEC.md)). All development of new *non-breaking* features should be done against this branch.
+* This branch is for version `1.4` of the specification ([link](https://github.com/openwdl/wdl/blob/wdl-1.4/SPEC.md)). All development of new *non-breaking* features should be done against this branch.
 * The next major version of the specification is version `2.0` ([link](https://github.com/openwdl/wdl/blob/wdl-2.0/SPEC.md)). All development of new *breaking* features should be done against that branch.
 
 If desired, previous versions of the spec can be found on the [GitHub branches page][github-branches].
@@ -47,9 +47,9 @@ If desired, previous versions of the spec can be found on the [GitHub branches p
 All products of the WDL project, including the specification, follow [semantic versioning](https://semver.org).
 That being said, the version of the WDL _language_ and the version of the WDL _specification_ are distinct:
 
-* The WDL _language_ has a two-number version (e.g., `1.3`). An increase in the minor (second) version number (e.g., `1.2` to `1.3`) indicates the addition of, or non-breaking changes to, the language or standard library functions. An increase in the major (first) version number (e.g., `1.0` to `2.0`) indicates that breaking changes have been made.
+* The WDL _language_ has a two-number version (e.g., `1.4`). An increase in the minor (second) version number (e.g., `1.3` to `1.4`) indicates the addition of, or non-breaking changes to, the language or standard library functions. An increase in the major (first) version number (e.g., `1.0` to `2.0`) indicates that breaking changes have been made.
 
-* The WDL _specification_ has a three-number version (e.g., `1.3.0`). The specification version tracks the language version, but there may also be patch releases (indicated by a change to the patch, or third, version number) that include fixes for typos, additional examples, or non-breaking clarifications of ambiguous language.
+* The WDL _specification_ has a three-number version (e.g., `1.4.0`). The specification version tracks the language version, but there may also be patch releases (indicated by a change to the patch, or third, version number) that include fixes for typos, additional examples, or non-breaking clarifications of ambiguous language.
 
 ### Contributing
 
