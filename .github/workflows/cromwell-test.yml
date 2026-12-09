@@ -2,6 +2,8 @@ name: Spec Compliance / Cromwell
 
 on:
   push:
+    branches:
+      - '**'
     paths:
       - 'SPEC.md'
   schedule:
@@ -62,6 +64,7 @@ jobs:
           path: ./.results/
 
       - name: Publish badge JSON
+        if: github.ref_type == 'branch'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
