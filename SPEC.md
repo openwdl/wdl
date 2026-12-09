@@ -1,6 +1,6 @@
 # Workflow Description Language (WDL)
 
-This is version 1.3.0 of the Workflow Description Language (WDL) specification. It describes WDL `version 1.3`. It introduces a number of new features (denoted by the ✨ symbol) and clarifications to the [1.2.*](https://github.com/openwdl/wdl/blob/wdl-1.2/SPEC.md) version of the specification.  For an execution engine to be considered compliant with WDL 1.3, you must pass 100% of the compliance tests using [`spectool`](https://github.com/openwdl/spectool).
+This is version 1.3.1 of the Workflow Description Language (WDL) specification. It describes WDL `version 1.3`. It introduces a number of new features (denoted by the ✨ symbol) and clarifications to the [1.2.*](https://github.com/openwdl/wdl/blob/wdl-1.2/SPEC.md) version of the specification.  For an execution engine to be considered compliant with WDL 1.3, you must pass 100% of the compliance tests using [`spectool`](https://github.com/openwdl/spectool).
 
 ## Deprecations
 
@@ -10,7 +10,8 @@ Aspects of the specification that will be removed in the [next major WDL version
 
 Revisions to this specification are made periodically in order to correct errors, clarify language, or add additional examples. Revisions are released as "patches" to the specification, i.e., the third number in the specification version is incremented. No functionality is added or removed after the initial revision of the specification is ratified.
 
-* [1.3.0](https://github.com/openwdl/wdl/tree/release-1.3.0/SPEC.md): 2026-01-12
+* [v1.3.1](https://github.com/openwdl/wdl/releases/tag/v1.3.1): 2026-12-09
+* [v1.3.0](https://github.com/openwdl/wdl/releases/tag/v1.3.0): 2026-01-12
  
 ## Table of Contents
 
