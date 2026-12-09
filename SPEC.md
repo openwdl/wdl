@@ -1,10 +1,19 @@
 # Workflow Description Language
 
+This is version 1.0.1 of the Workflow Description Language (WDL) specification. It describes WDL `version 1.0`.
+
+## Revisions
+
+Revisions to this specification are made periodically in order to correct errors, clarify language, or add additional examples. Revisions are released as "patches" to the specification, i.e., the third number in the specification version is incremented. No functionality is added or removed after the initial revision of the specification is ratified.
+
+* [v1.0.1](https://github.com/openwdl/wdl/releases/tag/v1.0.1): 2026-12-09
+
 ## Table Of Contents
 
 <!---toc start-->
 
 * [Workflow Description Language](#workflow-description-language)
+  * [Revisions](#revisions)
   * [Table Of Contents](#table-of-contents)
   * [Introduction](#introduction)
   * [State of the Specification](#state-of-the-specification)

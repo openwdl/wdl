@@ -17,7 +17,7 @@ Keep the changelog pleasant to read in the text editor:
 + Properly indent blocks.
 -->
 
-version development
+version 1.0.1
 ---------------------------
 
 + Clarified that inputs with default initializers retain their declared types
@@ -31,6 +31,9 @@ version development
 + Corrected the WDL 1.0 struct-assignment example to use object-literal syntax
   instead of map-literal syntax.
   ([#801](https://github.com/openwdl/wdl/pull/801)).
+
+version development
+---------------------------
 
 + Fixed description of ternary operator to say that the type, not the value,
   of the if-then-else is the same regardless of which side is evaluated.
